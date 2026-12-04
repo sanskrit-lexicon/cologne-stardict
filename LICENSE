@@ -1,3 +1,40 @@
+cologne-stardict — LICENSE SCOPE NOTICE
+=======================================
+
+This repository is licensed as follows.
+
+1. CODE, DOCUMENTATION AND ORIGINAL CONTENT.
+
+   The scripts and documentation of this repository are covered by the MIT
+   License reproduced in full below (© 2017 Sanskrit Lexicon).
+
+2. DICTIONARY DATA IS NOT COVERED BY THIS LICENSE.
+
+   The StarDict packages built by this repository embed dictionary data
+   from the Cologne Digital Sanskrit Dictionaries (CDSL). That data is not
+   licensed by this file. It lives in the csl-orig repository
+   (https://github.com/sanskrit-lexicon/csl-orig), and the license,
+   attribution and citation terms of each individual dictionary are stated
+   in that dictionary's own header file:
+
+       csl-orig/v02/<code>/<code>header.xml
+
+   where <code> is the dictionary code (for example
+   csl-orig/v02/mw/mwheader.xml for Monier-Williams). Those terms vary from
+   dictionary to dictionary and may change over time. Nothing in this
+   repository or in this LICENSE grants rights to dictionary data beyond
+   the terms stated in the relevant header file.
+
+   The per-dictionary license headers that copy_licence.sh copies into
+   output/licenses/ and production/licenses/ come from those same source
+   headers; where a copied header and the csl-orig source disagree, the
+   source header controls.
+
+The license text below is reproduced unchanged. This notice is not part of
+that text and does not alter its terms.
+
+=======================================================================
+
 MIT License
 
 Copyright (c) 2017 Sanskrit Lexicon
