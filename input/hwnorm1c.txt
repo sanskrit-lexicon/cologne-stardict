@@ -134101,7 +134101,7 @@ Aptia:Aptia:GRA,PW
 Aptikara:Aptikara:PW
 Aptokti:Aptokti:ABCH,BUR,MW,PW,SHS,WIL,YAT;AptoktiH:AP,SKD
 AptopadeSa:AptopadeSa:MW,PW
-Aptor.:Aptor..:FRI
+Aptor..:Aptor..:FRI
 AptoryAma:AptoryAma:ACC,IEG,MW,MW72,PUI,PW,PWG,STC;AptoryAmaH:AP
 AptoryAman:AptoryAman:MW,MW72,PW,PWG
 AptoryAmahOtra:AptoryAmahOtra:PW,PWKVN,SCH
@@ -138885,7 +138885,7 @@ india:india:PE
 indindira:indindira:ABCH,ARMH,BUR,LRV,MW72,PW,PWG,PWKVN,SCH,SHS,VCP,WIL,YAT;iMdiMdiraH:AP90;indindiraH:AP,SKD
 indindirA:indindirA:MW,PW,PWKVN,SCH
 indirA:indirA:ABCH,AP,ARMH,BOP,BUR,LRV,MD,MW,MW72,PUI,PW,PWG,PWKVN,SCH,SHS,SKD,STC,VCP,WIL,YAT;iMdirA:AP90
-indirASvinakfzRA:indirAASvinakfzRA:ACC
+indirAASvinakfzRA:indirAASvinakfzRA:ACC
 indirAdayita:indirAdayita:MW
 indirAnuja:indirAnuja:SCH
 indirApati:indirApati:SCH
@@ -150871,7 +150871,8 @@ fjUyA:fjUyA:AP,AP90,CAE,GRA,MW,MW72,PW,PWG
 fjUyu:fjUyu:AP,AP90,CAE,GRA,MW,MW72,PW,PWG
 fjju:fjju:BHS
 fjra:fjra:BUR,CAE,CCS,GRA,MD,MW,MW72,PW,PWG,SHS,VCP,WIL,YAT;fjraH:AP,SKD
-fjraSva:fjraaSva:GRA;fjraSva:PE
+fjraaSva:fjraaSva:GRA
+fjraSva:fjraSva:PE
 fjrASva:fjrASva:GRA,MW,PW,PWG,VEI
 fjriya:fjriya:MW72,PWG
 fjvac:fjvac:AP,AP90,GRA,MW72
@@ -165242,8 +165243,8 @@ kAzWin:kAzWin:MW,MW72,SHS,VCP,WIL,YAT
 kAzWI:kAzWI:PW,SCH
 kAzWIBU:kAzWIBU:MW
 kAzWIrasa:kAzWIrasa:MW,PW
-kAzWIla:kAzWIla:LRV,MW,MW72,PW,PWG,VCP;kAzWIlaH:SKD
-kAzWIlA:kAzWIlA:AP,AP90,BUR,MW,SHS,SKD,WIL,YAT
+kAzWIla:kAzWIla:MW,MW72,PW,PWG,VCP;kAzWIlaH:SKD
+kAzWIlA:kAzWIlA:AP,AP90,BUR,LRV,MW,SHS,SKD,WIL,YAT
 kAzWekzu:kAzWekzu:BEN,MW,PW,PWG,VCP
 kAzWoqumbarikA:kAzWoqumbarikA:VCP
 kAs:kAs:AP,AP90,BEN,BOP,BUR,CAE,CCS,LRV,MD,MW,MW72,PW,PWG,STC,VEI,YAT
@@ -165347,8 +165348,7 @@ kiMvara:kiMvaraH:AP
 kiMvarAwaka:kiMvarAwaka:BEN,LRV,MW,PW,PWG;kiMvarAwakaH:AP
 kiMvarRa:kiMvarRa:CAE,CCS,MW,PW,PWG
 kiMvA:kiMvA:AP,LRV,SHS,SKD,VCP
-kiMvid:kiMvid:AP,MW,PW,PWG
-kiMvida:kiMvida:LRV
+kiMvid:kiMvid:AP,LRV,MW,PW,PWG
 kiMvidya:kiMvidya:MW,PW
 kiMviDa:kiMviDa:MW,PW
 kiMviBAga:kiMviBAga:MW,PW,PWG
@@ -165481,21 +165481,21 @@ kiYcarikA:kiMcarikA:SCH
 kiYcaluka:kiYcaluka:SHS
 kiYciccIritapatrikA:kiMciccIritapattrikA:MW,PW
 kiYcicCeza:kiMcicCeza:MW,PW
-kiYcijjYa:kiMcijjYa:LRV,MW
+kiYcijjYa:kiMcijjYa:LRV,MW;kiYcijjYa:AP
 kiYcijjYatva:kiMcijjYatva:SCH
 kiYcit:kiYcit:ABCH,AP,ARMH,BOP,BUR,MW72,NMMB,SHS,SKD,VCP,WIL,YAT;kiMcit:LRV
 kiYcitka:kiMcitka:BHS,MD,MW,PW
-kiYcitkara:kiMcitkara:LRV,MW,PW,PWG
+kiYcitkara:kiMcitkara:LRV,MW,PW,PWG;kiYcitkara:AP
 kiYcitkartftva:kiMcitkartftva:SCH
-kiYcitkAla:kiMcitkAla:LRV
+kiYcitkAla:kiYcitkAla:AP;kiMcitkAla:LRV
 kiYcitkzaRAntara:kiMcitkzaRAntara:MW
 kiYcitpare:kiMcitpare:MW
 kiYcitpARi:kiMcitpARi:MW,PW,PWG
 kiYcitpuruzalakzaRa:kiMcitpuruzalakzaRa:PW
-kiYcitprARa:kiMcitprARa:BHS,LRV,MW
+kiYcitprARa:kiMcitprARa:BHS,LRV,MW;kiYcitprARa:AP
 kiYcitprOQA:kiYcitprOQA:ARMH
 kiYcid:kiMcid:MW,PW,PWG,PWKVN,SCH
-kiYcinmAtra:kiMcinmAtra:LRV,MW,PW,PWKVN,SCH
+kiYcinmAtra:kiMcinmAtra:LRV,MW,PW,PWKVN,SCH;kiYcinmAtra:AP
 kiYcilika:kiYcilika:BOP,BUR,MW,MW72,PW,PWG,SHS,VCP,WIL,YAT;kiMcilikaH:AP90;kiYcilikaH:AP,SKD
 kiYciluka:kiMcilukaH:AP90;kiYcilukaH:AP
 kiYculaka:kiYculaka:ARMH,MW,PW,PWG
@@ -168103,7 +168103,7 @@ kurukulodvaha:kurukulodvaha:INM
 kurukulla:kurukulla:BHS
 kurukullakA:kurukullakA:BHS
 kurukullA:kurukullA:MW,MW72,PW,PWG,VCP
-kurukzetra:kurukzetra:ABCH,AP90,BEN,BOP,CAE,CCS,FRI,INM,LRV,MCI,MD,MW,PE,PUI,PW,PWG,PWKVN,SCH,VCP,VEI,WIL,YAT;kurukzetraM:SKD
+kurukzetra:kurukzetra:ABCH,AP90,BEN,BOP,CAE,CCS,FRI,INM,LRV,MCI,MD,MW,PE,PUI,PW,PWG,PWKVN,SCH,SHS,VCP,VEI,WIL,YAT;kurukzetraM:SKD
 kurukzetraka:kurukzetraka:MW,PW,PWG
 kurukzetrakaTana:kurukzetrakaTana:INM
 kurukzetratIrTanirRaya:kurukzetratIrTanirRaya:ACC
@@ -168119,7 +168119,6 @@ kurukzetrin:kurukzetrin:MW,PW,PWG
 kurukzetriyoga:kurukzetriyogaH:AP
 kurukzetrIyatIrTasTalanirRaya:kurukzetrIyatIrTasTalanirRaya:ACC
 kurukzetrIyoga:kurukzetrIyoga:SHS,VCP,WIL,YAT;kurukzetrIyogaH:SKD
-kurukzeva:kurukzeva:SHS
 kurugArhapata:kurugArhapata:MW,PW,PWG
 kuruNga:kuruNga:GRA,MW,MW72,PW,PWG,VEI
 kuruc:kuruc:SCH
@@ -168339,9 +168338,8 @@ kulajyezWApacAyaka:kulajyezWApacAyaka:BHS
 kulaYja:kulaYja:MW,MW72,PW,PWG,SHS,VCP,WIL,YAT;kulaYjaH:SKD
 kulaYjana:kulaYjana:MW,PW,SHS,WIL,YAT;kulaYjanaH:SKD
 kulawa:kulawa:MW,MW72,PW,SHS,WIL,YAT;kulawaH:AP,AP90
-kulawapati:kulawapatiH:AP
 kulawA:kulawA:ABCH,AP,ARMH,BEN,BOP,FRI,LRV,MD,MW,PWG,SKD,STC,VCP
-kulawApati:kulawApati:LRV,MW,SHS,WIL,YAT
+kulawApati:kulawApati:LRV,MW,SHS,WIL,YAT;kulawApatiH:AP
 kulawApatI:kulawApatI:MW
 kulawAyate:kulawAyate:SCH
 kulawI:kulawI:MW72,PW,PWG,SHS,SKD,VCP,WIL,YAT
@@ -168563,9 +168561,10 @@ kulahuRqaka:kulahuRqaka:VCP
 kulA:kulA:ACPH,AP,MW
 kulAkula:kulAkula:AP,BHS,LRV,MW,PW,PWG,SHS,VCP,WIL,YAT
 kulAkulacakra:kulAkulacakra:ACC,VCP
-kulAkulatiTi:kulAkulatiTi:LRV,MW,PW,PWG,SHS,WIL,YAT;kulAkulatiTiH:SKD
+kulAkulatiTi:kulAkulatiTi:LRV,MW,PW,PWG,SHS,WIL,YAT;kulAkulatiTiH:AP,SKD
 kulAkulanakzatra:kulAkulanakzatra:MW,PW,PWG,SHS,WIL,YAT;kulAkulanakzatraM:SKD
-kulAkulavAra:kulAkulavAra:LRV,MW,PWG,SHS,WIL,YAT;kulAkulavAraH:SKD
+kulAkulanakzatram:kulAkulanakzatram:AP
+kulAkulavAra:kulAkulavAra:LRV,MW,PWG,SHS,WIL,YAT;kulAkulavAraH:AP,SKD
 kulAkuli:kulAkuli:MW,PW
 kulAkzutA:kulAkzutA:AP,AP90,BUR,MW,MW72,PW,PWG,SHS,WIL,YAT
 kulAKyA:kulAKyA:AP,IEG
@@ -178963,7 +178962,7 @@ gaNgAdvAra:gaNgAdvAra:BEN,BOP,INM,MCI,MW,PE,PW,PWG,VCP,WIL,YAT;gaMgAdvAra:LRV
 gaNgAdvAram:gaNgAdvAram:AP
 gaNgAdvAramAhAtmya:gaNgAdvAramAhAtmya:ACC,MW
 gaNgADara:gaNgADara:ACC,ARMH,MD,MW,PW,PWG,SHS,VCP,WIL,YAT;gaMgADara:LRV;gaNgADaraH:AP,SKD
-gaNgADaraDvarin:gaNgADaraaDvarin:ACC
+gaNgADaraaDvarin:gaNgADaraaDvarin:ACC
 gaNgADarakavi:gaNgADarakavi:ACC
 gaNgADarakoSa:gaNgADarakoSa:ACC
 gaNgADaracakravartin:gaNgADaracakravartin:ACC
@@ -187314,7 +187313,7 @@ gruc:gruc:AP,AP90,BEN,BOP,BUR,MW,MW72,PW,PWG,YAT
 gruca:gruca:SHS,SKD,VCP,WIL
 grucu:grucu:KRM
 grumuzwi:grumuzwi:MW,PW,PWG,PWKVN,SCH
-grek:greek:PE
+greek:greek:PE
 greDa:greDa:BHS,PW,PWKVN,SCH
 grezma:grezma:PWG
 grEva:grEva:AP,AP90,BEN,BOP,BUR,CAE,CCS,LRV,MD,MW,MW72,PW,PWG,SHS,STC,VCP,WIL,YAT;grEvaM:SKD
@@ -190211,7 +190210,7 @@ candIsaka:candIsaka:BHS
 candodayanAwakaprAkftavivfti:candodayanAwakaprAkftavivfti:ACC
 candy:candy:IEG
 candra:candra:ABCH,ACC,AP,ARMH,BEN,BHS,BOP,BUR,CAE,CCS,FRI,GRA,IEG,INM,LAN,MD,MW,MW72,NMMB,PE,PUI,PW,PWG,PWKVN,SCH,SHS,STC,VCP,VEI,WIL,YAT;caMdra:AP90,LRV;candraM:SKD;candraH:AP,SKD
-candragra:candraagra:GRA
+candraagra:candraagra:GRA
 candraka:candraka:ABCH,ACC,ARMH,BEN,BHS,CAE,CCS,IEG,INM,MCI,MW,MW72,PW,PWG,PWKVN,SCH,SHS,STC,VCP,WIL,YAT;caMdraka:LRV;candrakaM:SKD;caMdrakaH:AP90;candrakaH:AP,SKD
 candrakandala:candrakandala:SCH
 candrakam:candrakam:AP
@@ -199745,7 +199744,7 @@ jIyar:jIyar:IEG
 jIyAsam:jIyAsam:BUR
 jIyIkIyA:jIyIkIyA:PWG
 jIra:jIra:AP,AP90,BEN,BUR,CAE,CCS,FRI,GRA,LAN,LRV,MD,MW,MW72,PW,PWG,SCH,SHS,SNP,VCP,WIL,YAT;jIraH:AP,SKD
-jIraSva:jIraaSva:GRA
+jIraaSva:jIraaSva:GRA
 jIraka:jIraka:ABCH,ARMH,BEN,LRV,MW,MW72,PW,PWG,SHS,SNP,WIL,YAT;jIrakaH:AP,AP90,SKD
 jIrakam:jIrakam:PUI
 jIraNka:jIraNka:BHS
@@ -204496,7 +204495,7 @@ tarAlu:tarAlu:BUR,LRV,MW,PW,SHS,VCP,WIL,YAT;tarAluH:AP,AP90,SKD
 tarAvalI:tarAvalI:PWG
 tari:tari:AP,AP90,BEN,BUR,CAE,CCS,LRV,MD,MW,MW72,PW,PWG,SHS,STC,VCP,WIL,YAT;tariH:AP,AP90,SKD
 tariakkave:tariakkave:IEG
-tarirE:tariirE:IEG
+tariirE:tariirE:IEG
 tarika:tarika:BEN,CAE,CCS,IEG,LRV,MW,MW72,PW,PWG,SHS,VCP,WIL,YAT;tarikaH:AP,AP90,SKD
 tarikA:tarikA:AP,LRV,MW,SKD
 tarikin:tarikin:AP,AP90,LRV,MW,MW72,PW,PWG,SHS,WIL,YAT
@@ -226178,7 +226177,7 @@ Darmeya:Darmeya:PUI
 Darmeyu:Darmeyu:INM,MW,MW72,PUI,PW,PWG,STC,VCP
 DarmeSa:DarmeSa:CAE,LRV,MW,PW,PWG;DarmeSaH:AP
 DarmeSvara:DarmeSvara:ACC,BHS,CAE,MW,PUI,PW,PWG
-DarmeSvaragnihotrin:DarmeSvaraagnihotrin:ACC
+DarmeSvaraagnihotrin:DarmeSvaraagnihotrin:ACC
 DarmeSvaratIrTa:DarmeSvaratIrTa:MW,PW
 DarmeSvaradEvajYa:DarmeSvaradEvajYa:ACC
 DarmeSvararAja:DarmeSvararAja:BHS
@@ -284506,7 +284505,7 @@ BiRqipAla:BiRqipAla:BHS,PW,PWKVN,SCH
 BiRqimAla:BiRqimAla:MW,SCH
 BiRqItaka:BiRqItaka:MW,PW,VCP;BiRqItakaH:SKD
 Bit:Bit:SKD
-BitaraBaRqAraDikArin:BitaraBaRqAraaDikArin:IEG
+BitaraBaRqAraaDikArin:BitaraBaRqAraaDikArin:IEG
 Bitta:Bitta:ABCH,ARMH,BEN,BUR,CAE,CCS,LRV,MD,MW,MW72,PW,PWG,SHS,VCP,WIL,YAT;BittaM:AP90,SKD
 BittanaSukla:BittanaSukla:ACC
 Bittam:Bittam:AP
@@ -290418,7 +290417,7 @@ maDuyazwi:maDuyazwi:LRV,MW,PW,PWG,SHS,VCP,WIL,YAT;maDuyazwiH:AP,SKD
 maDuyazwikA:maDuyazwikA:AP,MW,PW,PWG,SHS,SKD,VCP,WIL,YAT
 maDuyazwI:maDuyazwI:AP,MW,PW,SKD
 maDura:maDura:ABCH,AP,AP90,ARMH,BEN,BHS,BOP,CAE,CCS,FRI,INM,LAN,LRV,MD,MW,MW72,NMMB,PE,PW,PWG,SCH,SHS,STC,VCP,WIL,YAT;maDuraM:SKD;maDuraH:AP,SKD
-maDuravyakta:maDuraavyakta:ARMH
+maDuraavyakta:maDuraavyakta:ARMH
 maDuraAcArya:maDuraAcArya:ACC
 maDuraka:maDuraka:AP,AP90,FRI,MD,MW,MW72,PW,PWG,SHS,WIL,YAT;maDurakaH:SKD
 maDurakaRwaka:maDurakaRwaka:MW,PW,PWG,SHS,WIL,YAT;maDurakaMwaka:LRV;maDurakaRwakaH:AP
@@ -299657,7 +299656,7 @@ miSf:miSf:BHS
 miSfza:miSfza:MW,MW72,PW,PWG
 miSr:miSr:AP,AP90,BEN,BOP,BUR,LRV,MW,MW72,SHS
 miSra:miSra:ABCH,ACC,AP,AP90,BEN,BOP,BUR,CCS,FRI,GRA,IEG,KRM,LAN,LRV,MD,MW,MW72,PW,PWG,SHS,SKD,STC,VCP,WIL,YAT;miSraM:SKD;miSraH:AP,SKD
-miSragnihotrin:miSraagnihotrin:ACC
+miSraagnihotrin:miSraagnihotrin:ACC
 miSraka:miSraka:AP,AP90,BEN,BHS,CAE,CCS,INM,LRV,MCI,MD,MW,MW72,PE,PW,PWG,SHS,STC,WIL,YAT;miSrakaM:SKD;miSrakaH:AP
 miSrakam:miSrakam:AP
 miSrakavyavahAra:miSrakavyavahAra:MW,PW
@@ -314121,9 +314120,9 @@ rAmagrAma:rAmagrAma:BHS,MW,PW,PWG
 rAmacakra:rAmacakra:MW,PW,PWG
 rAmacakravartin:rAmacakravartin:ACC
 rAmacandra:rAmacandra:ACC,ACSJ,BEN,CAE,CCS,MW,PUI,PW,PWG,SHS,VCP,WIL,YAT;rAmacaMdra:LRV;rAmacandraH:AP,SKD
-rAmacandraDvarin:rAmacandraaDvarin:ACC
-rAmacandraDvarIndra:rAmacandraaDvarIndra:ACC
-rAmacandrallaqIvAra:rAmacandraallaqIvAra:ACC
+rAmacandraaDvarin:rAmacandraaDvarin:ACC
+rAmacandraaDvarIndra:rAmacandraaDvarIndra:ACC
+rAmacandraallaqIvAra:rAmacandraallaqIvAra:ACC
 rAmacandraAcArya:rAmacandraAcArya:ACC
 rAmacandrakaruRAsAgaracandrikA:rAmacandrakaruRAsAgaracandrikA:ACC,MW,PW
 rAmacandrakavaca:rAmacandrakavaca:ACC,MW
@@ -314691,7 +314690,7 @@ rAmendrasarasvatI:rAmendrasarasvatI:ACC
 rAmeSa:rAmeSa:MW,PW,PWG
 rAmeSaBAratI:rAmeSaBAratI:ACC
 rAmeSvara:rAmeSvara:ACC,CAE,MD,MW,PE,PUI,PW,PWG;rAmeSvaraH:AP
-rAmeSvaraDvarasuDAmaRi:rAmeSvaraaDvarasuDAmaRi:ACC
+rAmeSvaraaDvarasuDAmaRi:rAmeSvaraaDvarasuDAmaRi:ACC
 rAmeSvaradatta:rAmeSvaradatta:ACC,MW
 rAmeSvarapaYcAnanaBawwAcArya:rAmeSvarapaYcAnanaBawwAcArya:ACC
 rAmeSvarapUjA:rAmeSvarapUjA:ACC,MW,PW
@@ -326558,7 +326557,7 @@ vastyam:vastyam:AP
 vastyarTam:vastyarTam:MW
 vastyOzaDa:vastyOzaDa:MW
 vastra:vastra:ABCH,ARMH,BEN,BOP,BUR,CAE,FRI,GRA,LAN,LRV,MD,MW,MW72,PW,PWG,SHS,STC,VCP,VEI,WIL,YAT;vastraM:AP90,SKD
-vastranta:vastraanta:ARMH
+vastraanta:vastraanta:ARMH
 vastraka:vastraka:MW,PW,PWG
 vastrakuwwima:vastrakuwwima:BEN,LRV,MW,PW,PWG,SHS,VCP,WIL,YAT;vastrakuwwimaM:SKD
 vastrakuwwimam:vastrakuwwimam:AP
@@ -352336,7 +352335,7 @@ SayyotTAyam:SayyotTAyam:AP,MW,PW,PWG
 SayyotsaNga:SayyotsaNga:MW;SayyotsaMga:LRV;SayyotsaNgaH:AP
 Sar:Sar:CCS,FRI,GRA,PW,PWG
 Sara:Sara:ABCH,ARMH,BEN,BHS,BOP,BUR,CAE,CCS,FRI,GRA,IEG,INM,LAN,LRV,MD,MW,MW72,NMMB,PW,PWG,SHS,SNP,STC,VCP,VEI,WIL,YAT;SaraM:SKD;SaraH:AP,AP90,SKD
-Sararcatka:Saraarcatka:VEI
+Saraarcatka:Saraarcatka:VEI
 Saraka:Saraka:MW,PW,PWG
 SarakARqa:SarakARqa:CAE,CCS,MW,SHS,VCP,WIL,YAT;SarakAMqa:LRV;SarakARqaH:AP
 SarakAra:SarakAra:CAE,MW,PW,PWG
@@ -381611,7 +381610,7 @@ sahasya:sahasya:ABCH,ARMH,BEN,BUR,CAE,CCS,GRA,LAN,LRV,MD,MW,MW72,PW,PWG,SHS,VCP,
 sahasyacandra:sahasyacandra:MW
 sahasyaSrI:sahasyaSrI:PUI
 sahasra:sahasra:ABCH,BEN,BOP,BUR,CAE,CCS,FRI,GRA,LAN,LRV,MD,MW,MW72,PW,PWG,SHS,STC,VCP,WIL,YAT;sahasraM:AP90,SKD
-sahasrarGa:sahasraarGa:GRA
+sahasraarGa:sahasraarGa:GRA
 sahasraka:sahasraka:AP,CAE,CCS,MW,PW,PWG
 sahasrakanDararAmAyaRa:sahasrakaMDararAmAyaRa:MW,PW;sahasrakanDararAmAyaRa:ACC
 sahasrakara:sahasrakara:AP,CAE,CCS,LRV,MW,PW,PWG,VCP
@@ -403130,7 +403129,7 @@ harihaya:harihaya:ARMH,BEN,CAE,CCS,INM,LRV,MW,PW,PWG,SHS,VCP,WIL,YAT;harihayaH:A
 harihayacaturaNga:harihayacaturaNga:ACC
 harihayAnuja:harihayAnuja:MW,PW
 harihara:harihara:ACC,CAE,CCS,LRV,MW,PW,PWG,SHS,VCP;hariharaH:AP,SKD
-hariharagnihotrin:hariharaagnihotrin:ACC
+hariharaagnihotrin:hariharaagnihotrin:ACC
 hariharaArya:hariharaArya:ACC
 hariharaupADyAya:hariharaupADyAya:ACC
 hariharakaTA:hariharakaTA:MW
