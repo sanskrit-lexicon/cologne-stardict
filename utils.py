@@ -3,6 +3,7 @@ import re
 import os
 from collections import defaultdict
 from functools import lru_cache
+from urllib.parse import quote
 from indic_transliteration.sanscript import transliterate, SchemeMap, SCHEMES, _get_scheme_map
 import params
 from parseheadline import parseheadline
@@ -49,8 +50,10 @@ def scanlink(dictId, pc):
     return url
 
 
-def correctionlink(dictId, lnum):
-    url = 'https://dub.sh/cslc?dict=' + dictId
+def correctionlink(dictId, lnum, hw):
+    # The form prefills dict, lnum and hw from the query string (issue #47).
+    url = ('https://dub.sh/cslc?dict=' + dictId.upper() + '&lnum=' + quote(lnum, safe='')
+           + '&hw=' + quote(hw, safe=''))
     return url
 
 
