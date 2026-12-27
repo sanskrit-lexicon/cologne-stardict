@@ -249,7 +249,7 @@ def _process_entry(entry, dictId, hwnormlist, altlist, dict_lbody):
         result += '\n' + '\n'.join(printchanges) + '\n'
     linkurl = utils.scanlink(dictId, pc)
     result += '<a href="' + linkurl + '" target="_blank">PDF</a>\n'
-    correctionurl = utils.correctionlink(dictId, l)
+    correctionurl = utils.correctionlink(dictId, l, key1)
     result += '<a href="' + correctionurl + '" target="_blank">Correction</a>\n'
     result = re.sub('[ \t]*\n', '\n', result)
     result = re.sub('[\n]+', '\n', result)

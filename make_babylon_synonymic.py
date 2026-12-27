@@ -102,7 +102,7 @@ def process_block(block_lines, dictId, production, hwnormlist):
         
     # Link URLs
     linkurl = utils.scanlink(dictId, pc)
-    correctionurl = utils.correctionlink(dictId, L)
+    correctionurl = utils.correctionlink(dictId, L, headwords[0])
     
     out_lines.append(f'<a href="{linkurl}" target="_blank">PDF</a>')
     out_lines.append(f'<a href="{correctionurl}" target="_blank">Correction</a>')
